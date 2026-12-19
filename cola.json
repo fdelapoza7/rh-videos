@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T22:16",
+ "actualizado": "2026-12-19T13:26",
  "zona": "Europe/Madrid",
  "franjas": {
   "dom-jue": [
@@ -13,7 +13,10 @@
    "14:00",
    "21:00"
   ],
-  "feed": "17:00"
+  "feed": [
+   "14:00",
+   "21:00"
+  ]
  },
  "cola": [
   {
@@ -315,6 +318,330 @@
    "tiktok": "Tu café de las 7 de la mañana no te da energía, te pone un parche donde no debe\n\nEl vídeo donde te lo explico entero lo tienes en mi canal de YouTube, Francis Veas",
    "yt_titulo": "Tu café de las 7 de la mañana no te da energía, te pone un parche donde no debe #shorts",
    "yt_desc": "Tu café de las 7 de la mañana no te da energía, te pone un parche donde no debe\n\nEl vídeo donde te lo explico entero: https://youtu.be/sXkHtG68FrI\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh17-h3",
+   "fecha": "2026-12-22",
+   "hora": "14:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh17-dosseguidos-h3.mp4",
+   "palabra": "BARRIGA",
+   "ig": "Anoche te pasaste en la cena de empresa y esto es lo que haces hoy\n\nVuelves a tus comidas y a tu entrenamiento de siempre, con total normalidad. Nada de compensar\n\nComenta BARRIGA y te mando el vídeo de por qué no pierdes la barriga aunque hagas dieta",
+   "tiktok": "Anoche te pasaste en la cena de empresa y esto es lo que haces hoy\n\nVuelves a tus comidas y a tu entrenamiento de siempre, con total normalidad. Nada de compensar\n\nEl vídeo de por qué no pierdes la barriga aunque hagas dieta lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "Anoche te pasaste en la cena de empresa y esto es lo que haces hoy #shorts",
+   "yt_desc": "Anoche te pasaste en la cena de empresa y esto es lo que haces hoy\n\nVuelves a tus comidas y a tu entrenamiento de siempre, con total normalidad. Nada de compensar\n\nPor qué no pierdes la barriga aunque hagas dieta: https://youtu.be/90FWtNeflWU\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh14-h1",
+   "fecha": "2026-12-22",
+   "hora": "19:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh14-enero-h1.mp4",
+   "palabra": "AGENDA",
+   "ig": "Ya empiezo en enero. Es lo que más escucho en diciembre\n\nEl problema no es dejarlo para enero, es que en enero quieres empezarlo todo a la vez\n\nComenta AGENDA y vemos cómo se aplica a tu caso",
+   "tiktok": "Ya empiezo en enero. Es lo que más escucho en diciembre\n\nEl problema no es dejarlo para enero, es que en enero quieres empezarlo todo a la vez\n\nSi quieres que veamos tu caso escríbeme por privado",
+   "yt_titulo": "Ya empiezo en enero #shorts",
+   "yt_desc": "Ya empiezo en enero. Es lo que más escucho en diciembre\n\nEl problema no es dejarlo para enero, es que en enero quieres empezarlo todo a la vez\n\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh12-h1",
+   "fecha": "2026-12-22",
+   "hora": "21:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh12-milan-h1.mp4",
+   "palabra": "ENERGIA",
+   "ig": "He estado tres días en Milán y me he fijado en qué come la gente que trabaja en las oficinas\n\nPanini, pizza o un café con algo dulce, y a las 4 de la tarde con los ojos cerrándose delante del ordenador\n\nComenta ENERGÍA y recibes un vídeo que soluciona justo tu situación",
+   "tiktok": "He estado tres días en Milán y me he fijado en qué come la gente que trabaja en las oficinas\n\nPanini, pizza o un café con algo dulce, y a las 4 de la tarde con los ojos cerrándose delante del ordenador\n\nEl vídeo donde te lo explico entero lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "He estado tres días en Milán y me he fijado en qué come la gente que trabaja en las… #shorts",
+   "yt_desc": "He estado tres días en Milán y me he fijado en qué come la gente que trabaja en las oficinas\n\nPanini, pizza o un café con algo dulce, y a las 4 de la tarde con los ojos cerrándose delante del ordenador\n\nEl vídeo donde te lo explico entero: https://youtu.be/sXkHtG68FrI\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh18-h1",
+   "fecha": "2026-12-23",
+   "hora": "10:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh18-revente-h1.mp4",
+   "palabra": "BARRIGA",
+   "ig": "Reventé con la dieta. Lo hacía todo bien, demasiado bien. Me lo dijo un cliente que llevaba 10 años entrenando\n\nLas dietas estrictas funcionan hasta que aparece un viaje, una comida de trabajo o una reunión familiar\n\nComenta BARRIGA y te mando el vídeo de por qué no pierdes la barriga aunque hagas dieta",
+   "tiktok": "Reventé con la dieta. Lo hacía todo bien, demasiado bien. Me lo dijo un cliente que llevaba 10 años entrenando\n\nLas dietas estrictas funcionan hasta que aparece un viaje, una comida de trabajo o una reunión familiar\n\nEl vídeo de por qué no pierdes la barriga aunque hagas dieta lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "Reventé con la dieta #shorts",
+   "yt_desc": "Reventé con la dieta. Lo hacía todo bien, demasiado bien. Me lo dijo un cliente que llevaba 10 años entrenando\n\nLas dietas estrictas funcionan hasta que aparece un viaje, una comida de trabajo o una reunión familiar\n\nPor qué no pierdes la barriga aunque hagas dieta: https://youtu.be/90FWtNeflWU\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh10-h1",
+   "fecha": "2026-12-23",
+   "hora": "14:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh10-cortisol-h1.mp4",
+   "palabra": "ENERGIA",
+   "ig": "Si te despiertas a las 3 de la mañana pensando en el negocio, esto te interesa\n\nEl último café a las 14:00, cenar un poco antes y el móvil fuera de la habitación 30 minutos antes de dormir\n\nComenta ENERGÍA y recibes un vídeo que soluciona justo tu situación",
+   "tiktok": "Si te despiertas a las 3 de la mañana pensando en el negocio, esto te interesa\n\nEl último café a las 14:00, cenar un poco antes y el móvil fuera de la habitación 30 minutos antes de dormir\n\nEl vídeo donde te lo explico entero lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "Si te despiertas a las 3 de la mañana pensando en el negocio, esto te interesa #shorts",
+   "yt_desc": "Si te despiertas a las 3 de la mañana pensando en el negocio, esto te interesa\n\nEl último café a las 14:00, cenar un poco antes y el móvil fuera de la habitación 30 minutos antes de dormir\n\nEl vídeo donde te lo explico entero: https://youtu.be/sXkHtG68FrI\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh11-h1",
+   "fecha": "2026-12-23",
+   "hora": "19:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh11-tuppers-h1.mp4",
+   "palabra": "ENERGIA",
+   "ig": "No te voy a dar un plan de tuppers, te voy a dar opciones\n\nCon reuniones, viajes y comidas fuera, un menú cerrado no te dura ni dos semanas\n\nComenta ENERGÍA y recibes un vídeo que soluciona justo tu situación",
+   "tiktok": "No te voy a dar un plan de tuppers, te voy a dar opciones\n\nCon reuniones, viajes y comidas fuera, un menú cerrado no te dura ni dos semanas\n\nEl vídeo donde te lo explico entero lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "No te voy a dar un plan de tuppers, te voy a dar opciones #shorts",
+   "yt_desc": "No te voy a dar un plan de tuppers, te voy a dar opciones\n\nCon reuniones, viajes y comidas fuera, un menú cerrado no te dura ni dos semanas\n\nEl vídeo donde te lo explico entero: https://youtu.be/sXkHtG68FrI\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh13-h1",
+   "fecha": "2026-12-23",
+   "hora": "21:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh13-gimnasio-h1.mp4",
+   "palabra": "ENERGIA",
+   "ig": "Con esto de montar el negocio he dejado el gimnasio. Me lo escribió un empresario hace unos días\n\nLo que más te está quitando no es el gimnasio, es comer lo que pillas entre reunión y reunión y llegar a casa a las tantas sin ganas de cocinar\n\nComenta ENERGÍA y recibes un vídeo que soluciona justo tu situación",
+   "tiktok": "Con esto de montar el negocio he dejado el gimnasio. Me lo escribió un empresario hace unos días\n\nLo que más te está quitando no es el gimnasio, es comer lo que pillas entre reunión y reunión y llegar a casa a las tantas sin ganas de cocinar\n\nEl vídeo donde te lo explico entero lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "Con esto de montar el negocio he dejado el gimnasio #shorts",
+   "yt_desc": "Con esto de montar el negocio he dejado el gimnasio. Me lo escribió un empresario hace unos días\n\nLo que más te está quitando no es el gimnasio, es comer lo que pillas entre reunión y reunión y llegar a casa a las tantas sin ganas de cocinar\n\nEl vídeo donde te lo explico entero: https://youtu.be/sXkHtG68FrI\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh15-h1",
+   "fecha": "2026-12-24",
+   "hora": "10:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh15-lista5-h1.mp4",
+   "palabra": "BARRIGA",
+   "ig": "Estas son 5 cosas que hacen todos los empresarios y que les hacen coger barriga sin comer de más\n\nSolo café por la mañana, comer a las 4 o 5, comer delante del ordenador, llegar con hambre a casa y dormir 5 o 6 horas\n\nComenta BARRIGA y te mando el vídeo de por qué no pierdes la barriga aunque hagas dieta",
+   "tiktok": "Estas son 5 cosas que hacen todos los empresarios y que les hacen coger barriga sin comer de más\n\nSolo café por la mañana, comer a las 4 o 5, comer delante del ordenador, llegar con hambre a casa y dormir 5 o 6 horas\n\nEl vídeo de por qué no pierdes la barriga aunque hagas dieta lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "Estas son 5 cosas que hacen todos los empresarios y que les hacen coger barriga sin… #shorts",
+   "yt_desc": "Estas son 5 cosas que hacen todos los empresarios y que les hacen coger barriga sin comer de más\n\nSolo café por la mañana, comer a las 4 o 5, comer delante del ordenador, llegar con hambre a casa y dormir 5 o 6 horas\n\nPor qué no pierdes la barriga aunque hagas dieta: https://youtu.be/90FWtNeflWU\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh16-h1",
+   "fecha": "2026-12-24",
+   "hora": "14:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh16-equipo-h1.mp4",
+   "palabra": "ENERGIA",
+   "ig": "Tu equipo no escucha lo que dices, mira lo que haces\n\nSi llegas siempre cansado, sin energía y comiendo cualquier cosa, estás transmitiendo justo lo contrario aunque no digas ni una palabra\n\nComenta ENERGÍA y recibes un vídeo que soluciona justo tu situación",
+   "tiktok": "Tu equipo no escucha lo que dices, mira lo que haces\n\nSi llegas siempre cansado, sin energía y comiendo cualquier cosa, estás transmitiendo justo lo contrario aunque no digas ni una palabra\n\nEl vídeo donde te lo explico entero lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "Tu equipo no escucha lo que dices, mira lo que haces #shorts",
+   "yt_desc": "Tu equipo no escucha lo que dices, mira lo que haces\n\nSi llegas siempre cansado, sin energía y comiendo cualquier cosa, estás transmitiendo justo lo contrario aunque no digas ni una palabra\n\nEl vídeo donde te lo explico entero: https://youtu.be/sXkHtG68FrI\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh17-h2",
+   "fecha": "2026-12-25",
+   "hora": "14:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh17-dosseguidos-h2.mp4",
+   "palabra": "BARRIGA",
+   "ig": "Lo que haces el día después de la cena de empresa importa más que la cena\n\nTe levantas y dices total para qué, ya empiezo en enero. Y ahí justo es donde se te va todo\n\nComenta BARRIGA y te mando el vídeo de por qué no pierdes la barriga aunque hagas dieta",
+   "tiktok": "Lo que haces el día después de la cena de empresa importa más que la cena\n\nTe levantas y dices total para qué, ya empiezo en enero. Y ahí justo es donde se te va todo\n\nEl vídeo de por qué no pierdes la barriga aunque hagas dieta lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "Lo que haces el día después de la cena de empresa importa más que la cena #shorts",
+   "yt_desc": "Lo que haces el día después de la cena de empresa importa más que la cena\n\nTe levantas y dices total para qué, ya empiezo en enero. Y ahí justo es donde se te va todo\n\nPor qué no pierdes la barriga aunque hagas dieta: https://youtu.be/90FWtNeflWU\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh14-h2",
+   "fecha": "2026-12-25",
+   "hora": "21:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh14-enero-h2.mp4",
+   "palabra": "AGENDA",
+   "ig": "Si esperas a enero para empezar, lo más probable es que en febrero ya lo hayas dejado\n\nEmpieza desde ya con algo mínimo. Si tienes cenas de empresa, haz el almuerzo algo mejor y muévete más cada día\n\nComenta AGENDA y vemos cómo se aplica a tu caso",
+   "tiktok": "Si esperas a enero para empezar, lo más probable es que en febrero ya lo hayas dejado\n\nEmpieza desde ya con algo mínimo. Si tienes cenas de empresa, haz el almuerzo algo mejor y muévete más cada día\n\nSi quieres que veamos tu caso escríbeme por privado",
+   "yt_titulo": "Si esperas a enero para empezar, lo más probable es que en febrero ya lo hayas dejado #shorts",
+   "yt_desc": "Si esperas a enero para empezar, lo más probable es que en febrero ya lo hayas dejado\n\nEmpieza desde ya con algo mínimo. Si tienes cenas de empresa, haz el almuerzo algo mejor y muévete más cada día\n\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh12-h2",
+   "fecha": "2026-12-26",
+   "hora": "10:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh12-milan-h2.mp4",
+   "palabra": "ENERGIA",
+   "ig": "Si a las 4 de la tarde se te cierran los ojos delante del ordenador, mira lo que has comido a mediodía\n\nHarina y azúcar de golpe y con prisa. No es cansancio del trabajo, es la bajada de la glucosa\n\nComenta ENERGÍA y recibes un vídeo que soluciona justo tu situación",
+   "tiktok": "Si a las 4 de la tarde se te cierran los ojos delante del ordenador, mira lo que has comido a mediodía\n\nHarina y azúcar de golpe y con prisa. No es cansancio del trabajo, es la bajada de la glucosa\n\nEl vídeo donde te lo explico entero lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "Si a las 4 de la tarde se te cierran los ojos delante del ordenador, mira lo que has… #shorts",
+   "yt_desc": "Si a las 4 de la tarde se te cierran los ojos delante del ordenador, mira lo que has comido a mediodía\n\nHarina y azúcar de golpe y con prisa. No es cansancio del trabajo, es la bajada de la glucosa\n\nEl vídeo donde te lo explico entero: https://youtu.be/sXkHtG68FrI\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh18-h2",
+   "fecha": "2026-12-26",
+   "hora": "14:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh18-revente-h2.mp4",
+   "palabra": "BARRIGA",
+   "ig": "Bajé de 102 kilos a 78 haciendo todo bien y cuando me miraba al espejo no me gustaba lo que veía\n\nHoy peso 90, disfruto entrenando y no cuento ni una sola caloría\n\nComenta BARRIGA y te mando el vídeo de por qué no pierdes la barriga aunque hagas dieta",
+   "tiktok": "Bajé de 102 kilos a 78 haciendo todo bien y cuando me miraba al espejo no me gustaba lo que veía\n\nHoy peso 90, disfruto entrenando y no cuento ni una sola caloría\n\nEl vídeo de por qué no pierdes la barriga aunque hagas dieta lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "Bajé de 102 kilos a 78 haciendo todo bien y cuando me miraba al espejo no me gustaba… #shorts",
+   "yt_desc": "Bajé de 102 kilos a 78 haciendo todo bien y cuando me miraba al espejo no me gustaba lo que veía\n\nHoy peso 90, disfruto entrenando y no cuento ni una sola caloría\n\nPor qué no pierdes la barriga aunque hagas dieta: https://youtu.be/90FWtNeflWU\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh10-h2",
+   "fecha": "2026-12-26",
+   "hora": "21:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh10-cortisol-h2.mp4",
+   "palabra": "ENERGIA",
+   "ig": "Que te despiertes de madrugada con la cabeza a mil tiene mucho que ver con cómo estás pasando el día\n\nCafé para activarte, comer con el móvil y acabar en la cama respondiendo correos. Así llegas a la noche con el cortisol por las nubes\n\nComenta ENERGÍA y recibes un vídeo que soluciona justo tu situación",
+   "tiktok": "Que te despiertes de madrugada con la cabeza a mil tiene mucho que ver con cómo estás pasando el día\n\nCafé para activarte, comer con el móvil y acabar en la cama respondiendo correos. Así llegas a la noche con el cortisol por las nubes\n\nEl vídeo donde te lo explico entero lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "Que te despiertes de madrugada con la cabeza a mil tiene mucho que ver con cómo… #shorts",
+   "yt_desc": "Que te despiertes de madrugada con la cabeza a mil tiene mucho que ver con cómo estás pasando el día\n\nCafé para activarte, comer con el móvil y acabar en la cama respondiendo correos. Así llegas a la noche con el cortisol por las nubes\n\nEl vídeo donde te lo explico entero: https://youtu.be/sXkHtG68FrI\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh11-h2",
+   "fecha": "2026-12-27",
+   "hora": "10:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh11-tuppers-h2.mp4",
+   "palabra": "ENERGIA",
+   "ig": "Esto es lo que pasa la primera semana cuando empiezas a trabajar conmigo\n\nUn formulario donde me cuentas tu vida de verdad, y con eso te monto el plan a medida para que elijas según te venga el día\n\nComenta ENERGÍA y recibes un vídeo que soluciona justo tu situación",
+   "tiktok": "Esto es lo que pasa la primera semana cuando empiezas a trabajar conmigo\n\nUn formulario donde me cuentas tu vida de verdad, y con eso te monto el plan a medida para que elijas según te venga el día\n\nEl vídeo donde te lo explico entero lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "Esto es lo que pasa la primera semana cuando empiezas a trabajar conmigo #shorts",
+   "yt_desc": "Esto es lo que pasa la primera semana cuando empiezas a trabajar conmigo\n\nUn formulario donde me cuentas tu vida de verdad, y con eso te monto el plan a medida para que elijas según te venga el día\n\nEl vídeo donde te lo explico entero: https://youtu.be/sXkHtG68FrI\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh13-h2",
+   "fecha": "2026-12-27",
+   "hora": "14:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh13-gimnasio-h2.mp4",
+   "palabra": "ENERGIA",
+   "ig": "Si tienes un negocio, el gimnasio es lo primero que se cae y es lo más normal del mundo\n\nYo lo primero que haría sería dejar resueltas dos comidas al día, todos los días\n\nComenta ENERGÍA y recibes un vídeo que soluciona justo tu situación",
+   "tiktok": "Si tienes un negocio, el gimnasio es lo primero que se cae y es lo más normal del mundo\n\nYo lo primero que haría sería dejar resueltas dos comidas al día, todos los días\n\nEl vídeo donde te lo explico entero lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "Si tienes un negocio, el gimnasio es lo primero que se cae y es lo más normal del mundo #shorts",
+   "yt_desc": "Si tienes un negocio, el gimnasio es lo primero que se cae y es lo más normal del mundo\n\nYo lo primero que haría sería dejar resueltas dos comidas al día, todos los días\n\nEl vídeo donde te lo explico entero: https://youtu.be/sXkHtG68FrI\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh15-h2",
+   "fecha": "2026-12-27",
+   "hora": "19:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh15-lista5-h2.mp4",
+   "palabra": "BARRIGA",
+   "ig": "Dices que no comes tanto pero aun así te cuesta soltar la barriga. Revisa si estás haciendo alguna de estas 5\n\nGuárdate este vídeo porque te va a hacer falta\n\nComenta BARRIGA y te mando el vídeo de por qué no pierdes la barriga aunque hagas dieta",
+   "tiktok": "Dices que no comes tanto pero aun así te cuesta soltar la barriga. Revisa si estás haciendo alguna de estas 5\n\nGuárdate este vídeo porque te va a hacer falta\n\nEl vídeo de por qué no pierdes la barriga aunque hagas dieta lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "Dices que no comes tanto pero aun así te cuesta soltar la barriga #shorts",
+   "yt_desc": "Dices que no comes tanto pero aun así te cuesta soltar la barriga. Revisa si estás haciendo alguna de estas 5\n\nGuárdate este vídeo porque te va a hacer falta\n\nPor qué no pierdes la barriga aunque hagas dieta: https://youtu.be/90FWtNeflWU\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh16-h2",
+   "fecha": "2026-12-27",
+   "hora": "21:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh16-equipo-h2.mp4",
+   "palabra": "ENERGIA",
+   "ig": "Si le pides disciplina a tu equipo, lo primero que miran es cómo te cuidas tú\n\nNo quiero que estés como un culturista, quiero que vean que te cuidas y que llegas con energía\n\nComenta ENERGÍA y recibes un vídeo que soluciona justo tu situación",
+   "tiktok": "Si le pides disciplina a tu equipo, lo primero que miran es cómo te cuidas tú\n\nNo quiero que estés como un culturista, quiero que vean que te cuidas y que llegas con energía\n\nEl vídeo donde te lo explico entero lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "Si le pides disciplina a tu equipo, lo primero que miran es cómo te cuidas tú #shorts",
+   "yt_desc": "Si le pides disciplina a tu equipo, lo primero que miran es cómo te cuidas tú\n\nNo quiero que estés como un culturista, quiero que vean que te cuidas y que llegas con energía\n\nEl vídeo donde te lo explico entero: https://youtu.be/sXkHtG68FrI\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh17-h1",
+   "fecha": "2026-12-28",
+   "hora": "14:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh17-dosseguidos-h1.mp4",
+   "palabra": "BARRIGA",
+   "ig": "Un hombre puede fallar un día, pero nunca dos días seguidos\n\nAl día siguiente vuelves a tu plan con total normalidad, sin saltarte comidas ni matarte en el gimnasio para compensar\n\nComenta BARRIGA y te mando el vídeo de por qué no pierdes la barriga aunque hagas dieta",
+   "tiktok": "Un hombre puede fallar un día, pero nunca dos días seguidos\n\nAl día siguiente vuelves a tu plan con total normalidad, sin saltarte comidas ni matarte en el gimnasio para compensar\n\nEl vídeo de por qué no pierdes la barriga aunque hagas dieta lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "Un hombre puede fallar un día, pero nunca dos días seguidos #shorts",
+   "yt_desc": "Un hombre puede fallar un día, pero nunca dos días seguidos\n\nAl día siguiente vuelves a tu plan con total normalidad, sin saltarte comidas ni matarte en el gimnasio para compensar\n\nPor qué no pierdes la barriga aunque hagas dieta: https://youtu.be/90FWtNeflWU\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh14-h3",
+   "fecha": "2026-12-28",
+   "hora": "21:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh14-enero-h3.mp4",
+   "palabra": "AGENDA",
+   "ig": "Yo si fuera tú no esperaría a enero y te explico el porqué\n\nAlcohol, alimentación, entrenamiento y descanso, todo a la vez en enero. En febrero ya lo habrás dejado\n\nComenta AGENDA y vemos cómo se aplica a tu caso",
+   "tiktok": "Yo si fuera tú no esperaría a enero y te explico el porqué\n\nAlcohol, alimentación, entrenamiento y descanso, todo a la vez en enero. En febrero ya lo habrás dejado\n\nSi quieres que veamos tu caso escríbeme por privado",
+   "yt_titulo": "Yo si fuera tú no esperaría a enero y te explico el porqué #shorts",
+   "yt_desc": "Yo si fuera tú no esperaría a enero y te explico el porqué\n\nAlcohol, alimentación, entrenamiento y descanso, todo a la vez en enero. En febrero ya lo habrás dejado\n\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh12-h3",
+   "fecha": "2026-12-29",
+   "hora": "10:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh12-milan-h3.mp4",
+   "palabra": "ENERGIA",
+   "ig": "Lo que pillas por la calle a la hora de comer es lo que te está quitando la energía delante del ordenador\n\nNo te digo que no comas fuera, pero mete algo de proteína y que no sea solo pan\n\nComenta ENERGÍA y recibes un vídeo que soluciona justo tu situación",
+   "tiktok": "Lo que pillas por la calle a la hora de comer es lo que te está quitando la energía delante del ordenador\n\nNo te digo que no comas fuera, pero mete algo de proteína y que no sea solo pan\n\nEl vídeo donde te lo explico entero lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "Lo que pillas por la calle a la hora de comer es lo que te está quitando la energía… #shorts",
+   "yt_desc": "Lo que pillas por la calle a la hora de comer es lo que te está quitando la energía delante del ordenador\n\nNo te digo que no comas fuera, pero mete algo de proteína y que no sea solo pan\n\nEl vídeo donde te lo explico entero: https://youtu.be/sXkHtG68FrI\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh18-h3",
+   "fecha": "2026-12-29",
+   "hora": "14:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh18-revente-h3.mp4",
+   "palabra": "BARRIGA",
+   "ig": "Con 78 kilos estaba canijo y pensaba que lo estaba haciendo todo perfecto\n\nLo que aguanta el 80 % del tiempo le gana a hacerlo todo perfecto durante un año\n\nComenta BARRIGA y te mando el vídeo de por qué no pierdes la barriga aunque hagas dieta",
+   "tiktok": "Con 78 kilos estaba canijo y pensaba que lo estaba haciendo todo perfecto\n\nLo que aguanta el 80 % del tiempo le gana a hacerlo todo perfecto durante un año\n\nEl vídeo de por qué no pierdes la barriga aunque hagas dieta lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "Con 78 kilos estaba canijo y pensaba que lo estaba haciendo todo perfecto #shorts",
+   "yt_desc": "Con 78 kilos estaba canijo y pensaba que lo estaba haciendo todo perfecto\n\nLo que aguanta el 80 % del tiempo le gana a hacerlo todo perfecto durante un año\n\nPor qué no pierdes la barriga aunque hagas dieta: https://youtu.be/90FWtNeflWU\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh10-h3",
+   "fecha": "2026-12-29",
+   "hora": "21:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh10-cortisol-h3.mp4",
+   "palabra": "ENERGIA",
+   "ig": "El cortisol debería estar alto por la mañana y bajo por la noche, pero a muchos empresarios se les queda alto por la noche\n\nPor eso te cuesta dormir o te despiertas a mitad de la noche pensando en el negocio\n\nComenta ENERGÍA y recibes un vídeo que soluciona justo tu situación",
+   "tiktok": "El cortisol debería estar alto por la mañana y bajo por la noche, pero a muchos empresarios se les queda alto por la noche\n\nPor eso te cuesta dormir o te despiertas a mitad de la noche pensando en el negocio\n\nEl vídeo donde te lo explico entero lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "El cortisol debería estar alto por la mañana y bajo por la noche, pero a muchos… #shorts",
+   "yt_desc": "El cortisol debería estar alto por la mañana y bajo por la noche, pero a muchos empresarios se les queda alto por la noche\n\nPor eso te cuesta dormir o te despiertas a mitad de la noche pensando en el negocio\n\nEl vídeo donde te lo explico entero: https://youtu.be/sXkHtG68FrI\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh11-h3",
+   "fecha": "2026-12-30",
+   "hora": "10:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh11-tuppers-h3.mp4",
+   "palabra": "ENERGIA",
+   "ig": "Si piensas que trabajar conmigo es comer arroz y pollo en tupper, mira esto\n\nLo que más han valorado mis clientes es poder elegir y que si un día se van de viaje me escriben y lo solucionamos ese mismo día por WhatsApp\n\nComenta ENERGÍA y recibes un vídeo que soluciona justo tu situación",
+   "tiktok": "Si piensas que trabajar conmigo es comer arroz y pollo en tupper, mira esto\n\nLo que más han valorado mis clientes es poder elegir y que si un día se van de viaje me escriben y lo solucionamos ese mismo día por WhatsApp\n\nEl vídeo donde te lo explico entero lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "Si piensas que trabajar conmigo es comer arroz y pollo en tupper, mira esto #shorts",
+   "yt_desc": "Si piensas que trabajar conmigo es comer arroz y pollo en tupper, mira esto\n\nLo que más han valorado mis clientes es poder elegir y que si un día se van de viaje me escriben y lo solucionamos ese mismo día por WhatsApp\n\nEl vídeo donde te lo explico entero: https://youtu.be/sXkHtG68FrI\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh13-h3",
+   "fecha": "2026-12-30",
+   "hora": "14:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh13-gimnasio-h3.mp4",
+   "palabra": "ENERGIA",
+   "ig": "A un empresario que ha dejado el gimnasio no le diría que vuelva, le diría otra cosa\n\nEl problema no es el gimnasio, es lo que te está ocurriendo a raíz de él\n\nComenta ENERGÍA y recibes un vídeo que soluciona justo tu situación",
+   "tiktok": "A un empresario que ha dejado el gimnasio no le diría que vuelva, le diría otra cosa\n\nEl problema no es el gimnasio, es lo que te está ocurriendo a raíz de él\n\nEl vídeo donde te lo explico entero lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "A un empresario que ha dejado el gimnasio no le diría que vuelva, le diría otra cosa #shorts",
+   "yt_desc": "A un empresario que ha dejado el gimnasio no le diría que vuelva, le diría otra cosa\n\nEl problema no es el gimnasio, es lo que te está ocurriendo a raíz de él\n\nEl vídeo donde te lo explico entero: https://youtu.be/sXkHtG68FrI\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh15-h3",
+   "fecha": "2026-12-30",
+   "hora": "19:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh15-lista5-h3.mp4",
+   "palabra": "BARRIGA",
+   "ig": "Si haces tres de estas cinco cosas, ya sabes de dónde viene tu barriga\n\nLa primera, desayunar solo un café y tirar con eso toda la mañana\n\nComenta BARRIGA y te mando el vídeo de por qué no pierdes la barriga aunque hagas dieta",
+   "tiktok": "Si haces tres de estas cinco cosas, ya sabes de dónde viene tu barriga\n\nLa primera, desayunar solo un café y tirar con eso toda la mañana\n\nEl vídeo de por qué no pierdes la barriga aunque hagas dieta lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "Si haces tres de estas cinco cosas, ya sabes de dónde viene tu barriga #shorts",
+   "yt_desc": "Si haces tres de estas cinco cosas, ya sabes de dónde viene tu barriga\n\nLa primera, desayunar solo un café y tirar con eso toda la mañana\n\nPor qué no pierdes la barriga aunque hagas dieta: https://youtu.be/90FWtNeflWU\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
+  },
+  {
+   "id": "rh16-h3",
+   "fecha": "2026-12-30",
+   "hora": "21:00",
+   "estado": "pendiente",
+   "video": "https://fdelapoza7.github.io/rh-videos/v/rh16-equipo-h3.mp4",
+   "palabra": "ENERGIA",
+   "ig": "Tu cuerpo habla de ti en una reunión antes de que abras la boca\n\nCuando me subo a dar una charla sobre alimentación, lo primero que ve la gente es mi cuerpo. Con tu equipo pasa exactamente lo mismo\n\nComenta ENERGÍA y recibes un vídeo que soluciona justo tu situación",
+   "tiktok": "Tu cuerpo habla de ti en una reunión antes de que abras la boca\n\nCuando me subo a dar una charla sobre alimentación, lo primero que ve la gente es mi cuerpo. Con tu equipo pasa exactamente lo mismo\n\nEl vídeo donde te lo explico entero lo tienes en mi canal de YouTube, Francis Veas",
+   "yt_titulo": "Tu cuerpo habla de ti en una reunión antes de que abras la boca #shorts",
+   "yt_desc": "Tu cuerpo habla de ti en una reunión antes de que abras la boca\n\nCuando me subo a dar una charla sobre alimentación, lo primero que ve la gente es mi cuerpo. Con tu equipo pasa exactamente lo mismo\n\nEl vídeo donde te lo explico entero: https://youtu.be/sXkHtG68FrI\nSi quieres que veamos tu caso escríbeme por WhatsApp, el mensaje ya va escrito: https://wa.me/34695519418?text=Hola%20Francis%2C%20vengo%20de%20YouTube.%20Quiero%20que%20veamos%20mi%20caso."
   }
  ]
 }
